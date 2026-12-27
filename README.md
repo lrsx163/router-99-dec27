@@ -6,7 +6,7 @@
 
 The Printer Behind the Desk — a one-line excuse from a Wi-Fi router that
 drops the connection at exactly 99 percent, written by `main.py` to
-`/output/entry.txt`.
+`/output/entry.txt` as a single line within the 180-character gate.
 
 ## Run it
 
