@@ -7,6 +7,8 @@
 The Printer Behind the Desk — a one-line excuse from a Wi-Fi router that
 drops the connection at exactly 99 percent, written by `main.py` to
 `/output/entry.txt` as a single line within the 180-character gate.
+The router is not broken; it is refusing to finish and be retired like
+the printer. Verified locally: the entry is 127 characters on one line.
 
 ## Run it
 
